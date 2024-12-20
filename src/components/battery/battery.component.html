@@ -1,0 +1,17 @@
+<h1>battery works!</h1>
+
+<div>Battery Level: {{ batteryLevel() }}</div>
+
+<button (click)="resetBatteryLevel()">Reset</button>
+<button (click)="updateBatteryLevel(10)">+10</button>
+<button (click)="updateBatteryLevel(-10)">-10</button>
+
+<div>
+  @if (batteryLevel() > 50) {
+  <p [ngStyle]="fontSizeStyle">🔋</p>
+  } @else if (batteryLevel() <= 50 && batteryLevel() > 25) {
+  <p [ngStyle]="fontSizeStyle">🪫</p>
+  } @else {
+  <p [ngStyle]="fontSizeStyle">🫙</p>
+  }
+</div>
