@@ -1,0 +1,67 @@
+{
+  "hash": "7caf978a",
+  "configHash": "5a0e8069",
+  "lockfileHash": "bbd8a3c7",
+  "browserHash": "93d4bcf0",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "fe4af745",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "aa628442",
+      "needsInterop": false
+    },
+    "@angular/material/button": {
+      "src": "../../../../../../node_modules/@angular/material/fesm2022/button.mjs",
+      "file": "@angular_material_button.js",
+      "fileHash": "363a890d",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "e2bf46d5",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "781fca91",
+      "needsInterop": false
+    },
+    "@angular/material/card": {
+      "src": "../../../../../../node_modules/@angular/material/fesm2022/card.mjs",
+      "file": "@angular_material_card.js",
+      "fileHash": "863bf5b3",
+      "needsInterop": false
+    },
+    "tslib": {
+      "src": "../../../../../../node_modules/tslib/tslib.es6.mjs",
+      "file": "tslib.js",
+      "fileHash": "ca3970c6",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-CRCRQVZN": {
+      "file": "chunk-CRCRQVZN.js"
+    },
+    "chunk-XKQZTW6I": {
+      "file": "chunk-XKQZTW6I.js"
+    },
+    "chunk-CDPZ5VI2": {
+      "file": "chunk-CDPZ5VI2.js"
+    },
+    "chunk-YX6VF5Z5": {
+      "file": "chunk-YX6VF5Z5.js"
+    },
+    "chunk-EPAV4CNQ": {
+      "file": "chunk-EPAV4CNQ.js"
+    }
+  }
+}

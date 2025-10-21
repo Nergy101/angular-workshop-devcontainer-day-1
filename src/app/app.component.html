@@ -1,1 +1,21 @@
-<app-battery></app-battery>
+<div>
+  @for (battery of batteries(); track battery) {
+  <app-battery
+    [(batteryName)]="battery.name"
+    [batteryLevel]="battery.level"
+    (newBatteryLevel)="onNewBatteryLevel(battery, $event)"
+  ></app-battery>
+
+  <mat-form-field>
+    <mat-label>Battery Name</mat-label>
+    <input matInput name="batteryName" type="text" [(ngModel)]="battery.name" />
+  </mat-form-field>
+
+  <div>
+    @for (level of battery.levels; track level) {
+    <p>Level: {{ level }}</p>
+    }
+  </div>
+  }
+<button mat-flat-button (click)="addBattery()">Add Battery</button>
+</div>

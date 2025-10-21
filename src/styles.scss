@@ -1,1 +1,31 @@
-/* You can add global styles to this file, and also import other style files */
+// @use '@angular/material' as mat;
+
+// @include mat.core();
+
+// $light-theme: mat.define-theme((
+//     color: (
+//       primary: mat.$blue-palette,
+//       tertiary: mat.$cyan-palette,
+//       theme-type: light
+//     )
+//   ));
+
+// html {
+//   // Apply the light theme by default
+//   @include mat.all-component-themes($light-theme);
+// }
+
+// .tertiary-button {
+//     @include mat.button-color($light-theme, $color-variant: tertiary);
+//   }
+
+@use '@angular/material' as mat;
+
+html {
+  color-scheme: light dark;
+  @include mat.theme((
+    color: mat.$violet-palette,
+    typography: Roboto,
+    density: 0
+  ));
+}
